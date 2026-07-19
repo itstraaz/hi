@@ -1,0 +1,1 @@
+let i=0;const c=document.getElementById('card');function render(){title.textContent=DATA[i].title;text.textContent=DATA[i].text}function nextSlide(){c.classList.add('hide');setTimeout(()=>{i=Math.min(i+1,DATA.length-1);render();c.classList.remove('hide')},600)}render();
